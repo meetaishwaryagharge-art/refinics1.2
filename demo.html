@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Section</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --primary-blue: #004289;
+            --accent-blue: #007bff;
+            --text-muted: #6c757d;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+
+        .contact-section { padding: 80px 0; }
+
+        .section-title { color: #212529; font-weight: 700; margin-bottom: 15px; }
+
+        .section-subtitle { color: var(--text-muted); max-width: 700px; margin: 0 auto 50px; line-height: 1.6; }
+
+        .contact-card {
+            background: #fff;
+            border: none;
+            border-radius: 12px;
+            padding: 40px 20px;
+            height: 100%;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .icon-box {
+            font-size: 40px;
+            color: var(--primary-blue);
+            margin-bottom: 25px;
+        }
+
+        .card-title {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #333;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .card-text { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 25px; }
+
+        .action-link {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .action-link:hover {
+            color: var(--accent-blue);
+            border-bottom: 2px solid var(--accent-blue);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .contact-card { margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="contact-section">
+    <div class="container text-center">
+        <h2 class="section-title">We are Here to Help You</h2>
+        <p class="section-subtitle">
+            Whether you have a question about our services or need expert financial advice, our team is ready to assist you in making the best decisions for your future.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-regular fa-calendar-check"></i></div>
+                    <h3 class="card-title">REFINICS Consultants LLP.</h3>
+                    <p class="card-text">
+                        (LLPIN: AAB-4278)<br>
+                        A/002, Ground Floor, Praneel CHS Ltd,<br>
+                        Borivali (West), Mumbai 400092
+                    </p>
+                    <a href="#" class="action-link" onclick="handleAction('Appointment')">Get Appointment</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-phone-volume"></i></div>
+                    <h3 class="card-title">Call Us At</h3>
+                    <p class="card-text">
+                        <strong>+91 9820788755</strong><br>
+                        <a href="mailto:info@refinics.com" class="text-decoration-none text-muted">info@refinics.com</a>
+                    </p>
+                    <a href="tel:+919820788755" class="action-link">Contact Us</a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-users-gear"></i></div>
+                    <h3 class="card-title">Talk to Advisor</h3>
+                    <p class="card-text">
+                        Need loan advice? Talk to our expert Loan advisors for customized solutions.
+                    </p>
+                    <a href="#" class="action-link" onclick="handleAction('Advisor')">Meet The Advisor</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script>
+    function handleAction(type) {
+        alert("Redirecting to " + type + " booking system...");
+        // You can replace this with actual modal triggers or page navigation
+    }
+</script>
+
+</body>
+</html>
